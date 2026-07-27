@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Sample Lab Blog</title>
+    <link>https://example.com/lab</link>
+    <description>Invented announcements for a fixture. Nothing here is real.</description>
+
+    <item>
+      <title>Sample Model 3 is now generally available</title>
+      <link>https://example.com/lab/sample-model-3-ga</link>
+      <description><![CDATA[<p>Sample Model 3 moves out of preview today. The <b>release</b> includes a 400k context window and per-token pricing roughly a third of the previous generation for batch workloads.</p>]]></description>
+      <pubDate>Sun, 01 Mar 2026 14:02:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Deprecating the v1 completions endpoint</title>
+      <link>https://example.com/lab/v1-deprecation</link>
+      <description>The v1 completions endpoint will stop accepting traffic in ninety days. Existing integrations should move to the messages endpoint, which is a field rename and a change to how system prompts are passed.</description>
+      <pubDate>Fri, 27 Feb 2026 09:15:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Notes from our internal design review process</title>
+      <link>https://example.com/lab/design-review-notes</link>
+      <description>A look at how the team runs written design reviews, why documents beat meetings for async teams, and what we changed after the last retrospective.</description>
+      <pubDate>Wed, 25 Feb 2026 17:40:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>This item has no link and must be skipped</title>
+      <description>A record with no URL has no dedup key, so the store has nothing to key it on. It is dropped at parse time rather than stored under a synthetic id that would duplicate on the next run.</description>
+      <pubDate>Tue, 24 Feb 2026 11:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Sample Agent Toolkit adds scheduled runs</title>
+      <link>https://example.com/lab/agent-toolkit-scheduling</link>
+      <description>The toolkit can now trigger an agent on a cron schedule with a persistent working directory between runs.</description>
+      <pubDate>not a parseable date</pubDate>
+    </item>
+
+  </channel>
+</rss>

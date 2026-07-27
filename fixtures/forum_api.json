@@ -1,0 +1,39 @@
+{
+  "note": "Synthetic fixture. No real posts, users, or URLs.",
+  "hits": [
+    {
+      "title": "Show: I replaced a 900 line scraper with 40 lines of adapters",
+      "url": "https://example.com/forum/item/91002",
+      "summary": "Writeup of moving from a branching parser to one class per source, with the migration steps and what broke.",
+      "points": 412,
+      "created_at": "2026-03-01T19:22:00Z"
+    },
+    {
+      "title": "Sample Model 3 pricing thread",
+      "url": "https://example.com/forum/item/90887",
+      "summary": "Long thread comparing pricing across providers for batch workloads. Several people posting measured numbers rather than list prices.",
+      "points": 268,
+      "created_at": "2026-03-01T15:05:00Z"
+    },
+    {
+      "title": "Why your open source benchmark is measuring the wrong thing",
+      "url": "https://example.com/forum/item/90731",
+      "summary": "Argument that most published benchmark harnesses leak information through their prompt templates.",
+      "points": 187,
+      "created_at": "2026-02-28T22:41:00Z"
+    },
+    {
+      "title": "Ask: how do you monitor a scheduled agent that fails silently?",
+      "url": "https://example.com/forum/item/90650",
+      "summary": "Discussion of alerting on absent output rather than on errors, since the common failure is a job that returns nothing and exits zero.",
+      "points": 94,
+      "created_at": "2026-02-27T13:18:00Z"
+    },
+    {
+      "title": "This entry has no url and must be skipped",
+      "summary": "Present to prove the parser drops unkeyable records instead of crashing the run.",
+      "points": 5,
+      "created_at": "2026-02-26T10:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "note": "Synthetic operator profile. This is the entire world the agent stage is given about who the briefing is for.",
+  "priorities": [
+    "Data pipelines that run unattended on a schedule",
+    "Cutting the per-run cost of a batch job without losing coverage",
+    "Anything that changes what a scheduled agent is allowed to do"
+  ],
+  "stack": [
+    "Python, no framework, standard library only",
+    "Runs on one machine on a timer, not on a cluster",
+    "Flat rate model access, so wall clock matters more than per-call price"
+  ],
+  "out_of_scope": [
+    "Funding rounds and market commentary",
+    "Model releases with no published pricing or availability date",
+    "Anything requiring infrastructure this operator does not run"
+  ]
+}

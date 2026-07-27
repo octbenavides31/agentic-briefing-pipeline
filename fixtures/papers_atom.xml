@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Sample Papers</title>
+  <updated>2026-03-01T08:00:00Z</updated>
+
+  <entry>
+    <id>https://example.com/papers/2603.00417</id>
+    <title>
+      Measuring Calibration Drift in Long Running
+      Retrieval Pipelines
+    </title>
+    <link rel="alternate" href="https://example.com/papers/2603.00417"/>
+    <summary>Invented abstract. We study how confidence estimates degrade as a
+    retrieval corpus ages, and propose a cheap monitor that flags drift before
+    downstream accuracy moves. Includes a benchmark over synthetic corpora.</summary>
+    <published>2026-03-01T08:00:00Z</published>
+  </entry>
+
+  <entry>
+    <id>https://example.com/papers/2602.19883</id>
+    <title>A Survey of Scheduling Strategies for Batch Inference</title>
+    <link rel="alternate" href="https://example.com/papers/2602.19883"/>
+    <summary>Invented abstract. A survey of queueing and batching approaches,
+    with a taxonomy and an open source harness for reproducing the comparisons.</summary>
+    <published>2026-02-28T08:00:00Z</published>
+  </entry>
+
+  <entry>
+    <id>urn:not-a-url:12345</id>
+    <title>Entry whose id is not a URL and has no alternate link</title>
+    <summary>Skipped for the same reason as the RSS item with no link. There is
+    nothing here that can serve as a stable key across runs.</summary>
+    <published>2026-02-27T08:00:00Z</published>
+  </entry>
+
+  <entry>
+    <id>https://example.com/papers/2602.17240</id>
+    <title>Cost Aware Prompt Compression Without Accuracy Loss</title>
+    <link rel="alternate" href="https://example.com/papers/2602.17240"/>
+    <summary>Invented abstract. A compression scheme that reduces prompt tokens
+    while holding task accuracy fixed on the reported benchmark suite.</summary>
+    <updated>2026-02-26T08:00:00Z</updated>
+  </entry>
+
+</feed>
