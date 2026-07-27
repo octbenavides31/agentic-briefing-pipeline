@@ -39,7 +39,7 @@ run 1
   FAIL Sample Broken Feed: FileNotFoundError
 
 11 items analyzed, 11 new
-wrote out\briefing.html
+wrote out/briefing.html
 ```
 
 One source is broken on purpose. The run completes and ships anyway.
@@ -119,7 +119,7 @@ $ python pipeline.py --degraded
   agent unavailable (stub configured to fail), continuing without analysis
 
 0 items analyzed, 11 new
-wrote out\briefing.html
+wrote out/briefing.html
 agent stage failed and the briefing shipped anyway. that is the design.
 ```
 
