@@ -16,7 +16,7 @@ Standard library only. No dependencies, no network, no API key, no spend.
 
 ## Why this exists
 
-This is a sanitized version of a system I run every morning. The production version pulls AI news from **36 configured sources**, hands the genuinely new items to a headless agent for ranking, and writes a briefing I read with coffee. As of its most recent run it was holding **656 items** inside a 21 day active window, **203** of them analyzed.
+This is a sanitized version of a system I run every morning. The production version pulls AI news from **36 configured sources**, hands the genuinely new items to a headless agent for ranking, and writes a briefing I read with coffee. As of 2026-07-28 it was holding **837 items** inside a rolling 21 day active window.
 
 That system is PowerShell, and its source list, prompt, and personal context aren't public. This repo is the same architecture in Python on invented data.
 
